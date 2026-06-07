@@ -1,0 +1,18 @@
+{
+  "name": "Edi ma",
+  "short_name": "Edi ma",
+  "description": "An open-source, account-free video editor that runs entirely in your browser. Cut, crop, overlay, caption, mix and export — 100% local, or self-host the storage backend.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#facc15",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
